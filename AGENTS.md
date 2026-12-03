@@ -32,7 +32,7 @@ pnpm check:generated-sync     # local only, needs `pnpm -r build` first
 
 `pnpm fix` is defined (`pnpm -r fix && eslint . --fix`) but currently fails because no package defines a `fix` script; use `pnpm exec eslint . --fix` instead.
 
-CI (`.github/workflows/ci.yml`) runs lint and tests through the reusable workflow from `book000/templates`, builds all packages, and verifies distribution and packed artifacts; depcheck is disabled. `release.yml` runs `pnpm -r build` and `semantic-release` on pushes to `develop` and `master`.
+CI (`.github/workflows/ci.yml`) runs lint and tests through the reusable workflow from `book000/templates`, builds all packages, and verifies distribution and packed artifacts. depcheck runs at the root; root-level tooling packages used only through config files or scripts are listed in `.depcheckrc.json` `ignores`. `release.yml` runs `pnpm -r build` and `semantic-release` on pushes to `develop` and `master`.
 
 ## Structure
 

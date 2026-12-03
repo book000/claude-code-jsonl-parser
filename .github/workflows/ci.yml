@@ -18,10 +18,6 @@ jobs:
     uses: book000/templates/.github/workflows/reusable-nodejs-ci-pnpm.yml@master
     with:
       directorys: "."
-      # depcheck reports monorepo-shared root devDependencies (semantic-release
-      # plugins, tsdown, typescript, etc.) as unused because it does not
-      # understand pnpm workspace package boundaries.
-      disabled-jobs: depcheck
 
   artifacts:
     runs-on: ubuntu-latest
