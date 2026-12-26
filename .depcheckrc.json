@@ -1,0 +1,13 @@
+{
+  "ignores": [
+    "@semantic-release/commit-analyzer",
+    "@semantic-release/exec",
+    "@semantic-release/github",
+    "@semantic-release/release-notes-generator",
+    "conventional-changelog-conventionalcommits",
+    "prettier",
+    "rimraf",
+    "semantic-release",
+    "tsdown"
+  ]
+}
